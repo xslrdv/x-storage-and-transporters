@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DRD",
+    "IAI",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:deepslate",
+    "I": "minecraft:iron_nugget",
+    "R": "minecraft:redstone",
+    "A": "#c:chests/wooden"
+  },
+  "result": {
+    "id": "xstoragetransporters:item_cluster",
+    "count": 1
+  }
+}

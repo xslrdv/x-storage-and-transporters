@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "OIO",
+    "IRI",
+    "OIO"
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "R": "minecraft:redstone",
+    "O": "minecraft:deepslate"
+  },
+  "result": {
+    "id": "xstoragetransporters:item_transporter",
+    "count": 4
+  }
+}

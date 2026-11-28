@@ -1,0 +1,16 @@
+{
+  "itemGroup.xstoragetransporters": "X Storage & Transporters",
+
+  "block.xstoragetransporters.item_cluster": "Item-Cluster",
+  "container.xstoragetransporters.item_cluster": "Item-Cluster",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Stapel nehmen",
+  "gui.xstoragetransporters.item_cluster.take_one": "Item nehmen",
+  "tooltip.xstoragetransporters.item_cluster": "Speicher: 1 Slot, bis zu %s Items",
+
+  "block.xstoragetransporters.item_container": "Item-Container",
+  "container.xstoragetransporters.item_container": "Item-Container",
+  "tooltip.xstoragetransporters.item_container": "Speicher: %s Slots, je 1 Stapel",
+
+  "block.xstoragetransporters.item_transporter": "Item-Transporter",
+  "item.xstoragetransporters.wrench": "Schraubenschlüssel"
+}

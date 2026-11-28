@@ -1,0 +1,16 @@
+{
+  "itemGroup.xstoragetransporters": "X Storage & Transporters",
+
+  "block.xstoragetransporters.item_cluster": "Кластер предметов",
+  "container.xstoragetransporters.item_cluster": "Кластер предметов",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Взять стак",
+  "gui.xstoragetransporters.item_cluster.take_one": "Взять предмет",
+  "tooltip.xstoragetransporters.item_cluster": "Хранилище: 1 слот, до %s предметов",
+
+  "block.xstoragetransporters.item_container": "Контейнер предметов",
+  "container.xstoragetransporters.item_container": "Контейнер предметов",
+  "tooltip.xstoragetransporters.item_container": "Хранилище: %s слота, по 1 стаку",
+
+  "block.xstoragetransporters.item_transporter": "Транспортёр предметов",
+  "item.xstoragetransporters.wrench": "Гаечный ключ"
+}

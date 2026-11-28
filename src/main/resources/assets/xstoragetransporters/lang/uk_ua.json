@@ -1,0 +1,16 @@
+{
+  "itemGroup.xstoragetransporters": "X Storage & Transporters",
+
+  "block.xstoragetransporters.item_cluster": "Кластер предметів",
+  "container.xstoragetransporters.item_cluster": "Кластер предметів",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Узяти стос",
+  "gui.xstoragetransporters.item_cluster.take_one": "Узяти предмет",
+  "tooltip.xstoragetransporters.item_cluster": "Сховище: 1 слот, до %s предметів",
+
+  "block.xstoragetransporters.item_container": "Контейнер предметів",
+  "container.xstoragetransporters.item_container": "Контейнер предметів",
+  "tooltip.xstoragetransporters.item_container": "Сховище: %s слоти, по 1 стаку",
+
+  "block.xstoragetransporters.item_transporter": "Транспортер предметів",
+  "item.xstoragetransporters.wrench": "Гайковий ключ"
+}

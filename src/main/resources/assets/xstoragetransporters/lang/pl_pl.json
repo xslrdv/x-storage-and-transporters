@@ -1,0 +1,16 @@
+{
+  "itemGroup.xstoragetransporters": "X Storage & Transporters",
+
+  "block.xstoragetransporters.item_cluster": "Klaster przedmiotów",
+  "container.xstoragetransporters.item_cluster": "Klaster przedmiotów",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Weź stak",
+  "gui.xstoragetransporters.item_cluster.take_one": "Weź przedmiot",
+  "tooltip.xstoragetransporters.item_cluster": "Pojemność: 1 slot, do %s przedmiotów",
+
+  "block.xstoragetransporters.item_container": "Kontener na przedmioty",
+  "container.xstoragetransporters.item_container": "Kontener na przedmioty",
+  "tooltip.xstoragetransporters.item_container": "Pojemność: %s slotów, po 1 staku",
+
+  "block.xstoragetransporters.item_transporter": "Transporter przedmiotów",
+  "item.xstoragetransporters.wrench": "Klucz francuski"
+}

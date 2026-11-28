@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "xstoragetransporters:item_container",
+    "xstoragetransporters:item_cluster",
+    "xstoragetransporters:item_transporter"
+  ]
+}

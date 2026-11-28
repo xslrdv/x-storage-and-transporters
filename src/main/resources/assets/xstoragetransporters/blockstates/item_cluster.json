@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xstoragetransporters:block/item_cluster"
+    },
+    "facing=east": {
+      "model": "xstoragetransporters:block/item_cluster",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xstoragetransporters:block/item_cluster",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xstoragetransporters:block/item_cluster",
+      "y": 270
+    }
+  }
+}

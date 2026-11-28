@@ -1,0 +1,61 @@
+{
+  "multipart": [
+    {
+      "apply": { "model": "xstoragetransporters:block/item_transporter_core" }
+    },
+
+    {
+      "when": { "north": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm" }
+    },
+    {
+      "when": { "north": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract" }
+    },
+
+    {
+      "when": { "east": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm", "y": 90 }
+    },
+    {
+      "when": { "east": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract", "y": 90 }
+    },
+
+    {
+      "when": { "south": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm", "y": 180 }
+    },
+    {
+      "when": { "south": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract", "y": 180 }
+    },
+
+    {
+      "when": { "west": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm", "y": 270 }
+    },
+    {
+      "when": { "west": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract", "y": 270 }
+    },
+
+    {
+      "when": { "up": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm", "x": 270 }
+    },
+    {
+      "when": { "up": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract", "x": 270 }
+    },
+
+    {
+      "when": { "down": "connected" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_arm", "x": 90 }
+    },
+    {
+      "when": { "down": "extract" },
+      "apply": { "model": "xstoragetransporters:block/item_transporter_extract", "x": 90 }
+    }
+  ]
+}

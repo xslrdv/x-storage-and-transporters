@@ -1,0 +1,16 @@
+{
+  "itemGroup.xstoragetransporters": "X Storage & Transporters",
+  
+  "block.xstoragetransporters.item_cluster": "Item Cluster",
+  "container.xstoragetransporters.item_cluster": "Item Cluster",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Take stack",
+  "gui.xstoragetransporters.item_cluster.take_one": "Take item",
+  "tooltip.xstoragetransporters.item_cluster": "Storage: 1 slot, up to %s items",
+
+  "block.xstoragetransporters.item_container": "Item Container",
+  "container.xstoragetransporters.item_container": "Item Container",
+  "tooltip.xstoragetransporters.item_container": "Storage: %s slots, 1 stack each",
+
+  "block.xstoragetransporters.item_transporter": "Item Transporter",
+  "item.xstoragetransporters.wrench": "Wrench"
+}
