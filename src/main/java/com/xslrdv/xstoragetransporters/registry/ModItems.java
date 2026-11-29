@@ -3,6 +3,7 @@ package com.xslrdv.xstoragetransporters.registry;
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
 import com.xslrdv.xstoragetransporters.item.WrenchItem;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
@@ -33,7 +34,13 @@ public class ModItems {
             () -> new Item.Properties().stacksTo(1)
         );
 
+    public static final DeferredItem<BlockItem> FLUID_CONTAINER = ITEMS.registerSimpleBlockItem(
+            "fluid_container",
+            ModBlocks.FLUID_CONTAINER
+        );
+
     public static void register(IEventBus bus) {
         ITEMS.register(bus);
+        XStorageTransporters.registerAliases(BuiltInRegistries.ITEM, ITEMS);
     }
 }

@@ -1,10 +1,12 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.block.entity.FluidContainerBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemClusterBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemContainerBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemTransporterBlockEntity;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;
@@ -27,7 +29,12 @@ public class ModBlockEntities {
         BLOCK_ENTITIES.register("item_transporter",
             () -> new BlockEntityType<>(ItemTransporterBlockEntity::new, ModBlocks.ITEM_TRANSPORTER.get()));
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidContainerBlockEntity>> FLUID_CONTAINER =
+        BLOCK_ENTITIES.register("fluid_container",
+            () -> new BlockEntityType<>(FluidContainerBlockEntity::new, ModBlocks.FLUID_CONTAINER.get()));
+
     public static void register(IEventBus bus) {
         BLOCK_ENTITIES.register(bus);
+        XStorageTransporters.registerAliases(BuiltInRegistries.BLOCK_ENTITY_TYPE, BLOCK_ENTITIES);
     }
 }

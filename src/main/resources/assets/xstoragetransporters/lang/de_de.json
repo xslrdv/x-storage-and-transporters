@@ -12,5 +12,11 @@
   "tooltip.xstoragetransporters.item_container": "Speicher: %s Slots, je 1 Stapel",
 
   "block.xstoragetransporters.item_transporter": "Item-Transporter",
-  "item.xstoragetransporters.wrench": "Schraubenschlüssel"
+  "item.xstoragetransporters.wrench": "Schraubenschlüssel",
+
+  "block.xstoragetransporters.fluid_container": "Flüssigkeitsbehälter",
+  "container.xstoragetransporters.fluid_container": "Flüssigkeitsbehälter",
+  "gui.xstoragetransporters.fluid_container.empty": "Leer",
+  "tooltip.xstoragetransporters.fluid_container": "Kapazität: %s mB",
+  "tooltip.xstoragetransporters.fluid_container.stored": "Gespeichert: %s (%s / %s mB)"
 }

@@ -3,6 +3,7 @@
   "values": [
     "xstoragetransporters:item_container",
     "xstoragetransporters:item_cluster",
-    "xstoragetransporters:item_transporter"
+    "xstoragetransporters:item_transporter",
+    "xstoragetransporters:fluid_container"
   ]
 }

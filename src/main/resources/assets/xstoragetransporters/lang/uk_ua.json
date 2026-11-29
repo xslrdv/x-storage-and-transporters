@@ -12,5 +12,11 @@
   "tooltip.xstoragetransporters.item_container": "Сховище: %s слоти, по 1 стаку",
 
   "block.xstoragetransporters.item_transporter": "Транспортер предметів",
-  "item.xstoragetransporters.wrench": "Гайковий ключ"
+  "item.xstoragetransporters.wrench": "Гайковий ключ",
+
+  "block.xstoragetransporters.fluid_container": "Рідинний контейнер",
+  "container.xstoragetransporters.fluid_container": "Рідинний контейнер",
+  "gui.xstoragetransporters.fluid_container.empty": "Порожньо",
+  "tooltip.xstoragetransporters.fluid_container": "Місткість: %s мБ",
+  "tooltip.xstoragetransporters.fluid_container.stored": "Зберігається: %s (%s / %s мБ)"
 }

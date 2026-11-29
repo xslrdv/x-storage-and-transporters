@@ -21,16 +21,21 @@ import com.xslrdv.xstoragetransporters.registry.ModBlockEntities;
 import com.xslrdv.xstoragetransporters.registry.ModBlocks;
 import com.xslrdv.xstoragetransporters.registry.ModCapabilities;
 import com.xslrdv.xstoragetransporters.registry.ModCreativeTabs;
+import com.xslrdv.xstoragetransporters.registry.ModDataComponents;
 import com.xslrdv.xstoragetransporters.registry.ModItems;
 import com.xslrdv.xstoragetransporters.registry.ModMenus;
 
 import net.minecraft.resources.Identifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.minecraft.core.Registry;
 
 @Mod(XStorageTransporters.MODID)
 public class XStorageTransporters {
     public static final String MODID = "xstoragetransporters";
+    public static final String LEGACY_MODID = "xstorageandtransporters";
 
     public XStorageTransporters(IEventBus modEventBus) {
         ModBlocks.register(modEventBus);
@@ -39,9 +44,21 @@ public class XStorageTransporters {
         ModMenus.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
         ModCapabilities.register(modEventBus);
+        ModDataComponents.register(modEventBus);
     }
-
+    
     public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MODID, path);
+    }
+
+    public static Identifier legacyId(String path) {
+        return Identifier.fromNamespaceAndPath(LEGACY_MODID, path);
+    }
+
+    public static <T> void registerAliases(Registry<T> registry, DeferredRegister<? extends T> deferredRegister) {
+        for (DeferredHolder<? extends T, ? extends T> entry : deferredRegister.getEntries()) {
+            String path = entry.getId().getPath();
+            registry.addAlias(legacyId(path), entry.getId());
+        }
     }
 }

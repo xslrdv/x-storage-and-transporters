@@ -1,10 +1,12 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.block.FluidContainerBlock;
 import com.xslrdv.xstoragetransporters.block.ItemClusterBlock;
 import com.xslrdv.xstoragetransporters.block.ItemContainerBlock;
 import com.xslrdv.xstoragetransporters.block.ItemTransporterBlock;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.neoforged.bus.api.IEventBus;
@@ -36,7 +38,16 @@ public class ModBlocks {
                 .noOcclusion()) // if block is must be transparent sides, not full fill one cube
         );
 
+    public static final DeferredBlock<Block> FLUID_CONTAINER = BLOCKS.registerBlock(
+            "fluid_container",
+            props -> new FluidContainerBlock(props
+                .strength(3.5f, 6f)
+                .sound(SoundType.IRON)
+                .noOcclusion())
+        );
+
     public static void register(IEventBus bus) {
         BLOCKS.register(bus);
+        XStorageTransporters.registerAliases(BuiltInRegistries.BLOCK, BLOCKS);
     }
 }

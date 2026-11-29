@@ -12,5 +12,11 @@
   "tooltip.xstoragetransporters.item_container": "Хранилище: %s слота, по 1 стаку",
 
   "block.xstoragetransporters.item_transporter": "Транспортёр предметов",
-  "item.xstoragetransporters.wrench": "Гаечный ключ"
+  "item.xstoragetransporters.wrench": "Гаечный ключ",
+
+  "block.xstoragetransporters.fluid_container": "Жидкостный контейнер",
+  "container.xstoragetransporters.fluid_container": "Жидкостный контейнер",
+  "gui.xstoragetransporters.fluid_container.empty": "Пусто",
+  "tooltip.xstoragetransporters.fluid_container": "Вместимость: %s мБ",
+  "tooltip.xstoragetransporters.fluid_container.stored": "Хранится: %s (%s / %s мБ)"
 }

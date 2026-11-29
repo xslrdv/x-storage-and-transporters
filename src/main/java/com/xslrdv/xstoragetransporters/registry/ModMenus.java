@@ -1,9 +1,11 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.menu.FluidContainerMenu;
 import com.xslrdv.xstoragetransporters.menu.ItemClusterMenu;
 import com.xslrdv.xstoragetransporters.menu.ItemContainerMenu;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.MenuType;
 import net.neoforged.bus.api.IEventBus;
@@ -21,7 +23,11 @@ public class ModMenus {
     public static final DeferredHolder<MenuType<?>, MenuType<ItemClusterMenu>> ITEM_CLUSTER =
         MENUS.register("item_cluster", () -> IMenuTypeExtension.create(ItemClusterMenu::new));
 
+    public static final DeferredHolder<MenuType<?>, MenuType<FluidContainerMenu>> FLUID_CONTAINER =
+        MENUS.register("fluid_container", () -> IMenuTypeExtension.create(FluidContainerMenu::new));
+
     public static void register(IEventBus bus) {
         MENUS.register(bus);
+        XStorageTransporters.registerAliases(BuiltInRegistries.MENU, MENUS);
     }
 }
