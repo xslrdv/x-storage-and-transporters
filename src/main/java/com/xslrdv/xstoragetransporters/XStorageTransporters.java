@@ -1,5 +1,5 @@
 /*
- * X Storage & Transporters - Vanilla-friendly and balanced mod featuring simple, spacious storage containers and an easy-to-use item transporter (pipes) for moving items.
+ * X Storage & Transporters - Vanilla-friendly and balanced mod featuring simple, spacious storage containers and easy-to-use transporters (pipes) for items, fluids, and energy.
  * Copyright (C) 2026 xslrdv
  *
  * This program is free software: you can redistribute it and/or modify

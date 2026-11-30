@@ -28,6 +28,7 @@ public class ModCreativeTabs {
                     output.accept(ModItems.WRENCH.get());
 
                     output.accept(ModItems.FLUID_CONTAINER.get());
+                    output.accept(ModItems.FLUID_TRANSPORTER.get());
                 })
                 .build();
     }

@@ -2,6 +2,7 @@ package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
 import com.xslrdv.xstoragetransporters.block.FluidContainerBlock;
+import com.xslrdv.xstoragetransporters.block.FluidTransporterBlock;
 import com.xslrdv.xstoragetransporters.block.ItemClusterBlock;
 import com.xslrdv.xstoragetransporters.block.ItemContainerBlock;
 import com.xslrdv.xstoragetransporters.block.ItemTransporterBlock;
@@ -45,6 +46,14 @@ public class ModBlocks {
                 .sound(SoundType.IRON)
                 .noOcclusion())
         );
+
+    public static final DeferredBlock<FluidTransporterBlock> FLUID_TRANSPORTER = BLOCKS.registerBlock(
+        "fluid_transporter",
+        props -> new FluidTransporterBlock(props
+            .strength(3.5f, 6f)
+            .sound(SoundType.IRON)
+            .noOcclusion())
+    );
 
     public static void register(IEventBus bus) {
         BLOCKS.register(bus);

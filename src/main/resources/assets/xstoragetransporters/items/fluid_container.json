@@ -1,6 +1,18 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "xstoragetransporters:block/fluid_container"
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "xstoragetransporters:block/fluid_container"
+      },
+      {
+        "type": "minecraft:special",
+        "base": "xstoragetransporters:block/fluid_container",
+        "model": {
+          "type": "xstoragetransporters:fluid_container_fluid"
+        }
+      }
+    ]
   }
 }

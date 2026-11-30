@@ -4,6 +4,7 @@ import com.xslrdv.xstoragetransporters.XStorageTransporters;
 import com.xslrdv.xstoragetransporters.block.entity.FluidContainerBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemClusterBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemContainerBlockEntity;
+import com.xslrdv.xstoragetransporters.client.model.StoredFluidProperty;
 import com.xslrdv.xstoragetransporters.client.renderer.FluidContainerRenderer;
 import com.xslrdv.xstoragetransporters.client.renderer.ItemClusterBlockEntityRenderer;
 import com.xslrdv.xstoragetransporters.client.screen.FluidContainerScreen;
@@ -12,6 +13,7 @@ import com.xslrdv.xstoragetransporters.client.screen.ItemContainerScreen;
 import com.xslrdv.xstoragetransporters.registry.ModBlockEntities;
 import com.xslrdv.xstoragetransporters.registry.ModBlocks;
 import com.xslrdv.xstoragetransporters.registry.ModMenus;
+import com.xslrdv.xstoragetransporters.client.renderer.FluidContainerItemRenderer;
 
 import net.minecraft.ChatFormatting;
 import net.neoforged.api.distmarker.Dist;
@@ -19,8 +21,11 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
+import net.neoforged.neoforge.client.event.RegisterSelectItemModelPropertyEvent;
+import net.neoforged.neoforge.client.event.RegisterSpecialModelRendererEvent;
 import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
 
 import com.xslrdv.xstoragetransporters.registry.ModDataComponents;
 import net.neoforged.neoforge.fluids.FluidStack;
@@ -41,6 +46,22 @@ public class ModClientEvents {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModBlockEntities.ITEM_CLUSTER.get(), ItemClusterBlockEntityRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.FLUID_CONTAINER.get(), FluidContainerRenderer::new);
+    }
+
+    @SubscribeEvent
+    public static void registerSelectProperties(RegisterSelectItemModelPropertyEvent event) {
+        event.register(
+                Identifier.fromNamespaceAndPath(XStorageTransporters.MODID, "stored_fluid"),
+                StoredFluidProperty.TYPE
+        );
+    }
+
+    @SubscribeEvent
+    public static void registerSpecialRenderers(RegisterSpecialModelRendererEvent event) {
+        event.register(
+                Identifier.fromNamespaceAndPath(XStorageTransporters.MODID, "fluid_container_fluid"),
+                FluidContainerItemRenderer.Unbaked.MAP_CODEC
+        );
     }
 
     @SubscribeEvent

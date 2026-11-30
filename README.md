@@ -1,7 +1,7 @@
 # 📦 X Storage & Transporters
-A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard Chests and Hoppers with balanced storage and logistics. Equipped with high-capacity **Item Containers**, bulk **Item Clusters**, and simple **Item transporters** (*Pipes*) for moving items, it brings clean, intuitive storage management seamlessly into survival gameplay.
+A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard Chests, Hoppers, and Buckets with balanced storage and logistics. Equipped with high-capacity **Item Containers**, bulk **Item Clusters**, **Fluid Containers**, and simple **Transporters** (*Pipes*) for moving items and liquids, it brings clean, intuitive storage management seamlessly into survival gameplay.
 
-> ⚠️ **Early Development:** This mod is in active development - new features, fluids, energy, and upgrades are planned for upcoming releases.
+> ⚠️ **Early Development:** This mod is in active development - new features, energy storage/transport, and upgrades are planned for upcoming releases.
 
 ---
 
@@ -14,6 +14,10 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard 
 - **Item Transporter (Pipes)**
   - Easy-to-use item pipes for transferring items cleanly between *containers*, *clusters*, and *vanilla blocks* without complex wiring or lag.
   - Transfers **2 items per second** between connected containers.
+- **Fluid Container**
+  - Compact liquid storage block for holding and managing fluids cleanly without sprawling tank setups.
+- **Fluid Transporter (Pipes)**
+  - Straightforward fluid pipes for pumping and transferring liquids between *fluid containers* and *fluid-handling blocks*.
 - **Wrench Configuration**
   - Craft a *Wrench* using an *Iron Nugget*, a *Stick*, and *Gray Dye* to easily configure transporter connections, extraction modes, or dismantle blocks.
 
@@ -22,8 +26,8 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard 
 ## 💡 Why X Storage & Transporters?
 
 - **Vanilla-Friendly & Balanced, Not Overpowered** - Fair crafting recipes and reasonable capacities keep survival progression meaningful.
-- **Simple Storage & Transport, Nothing More** - No digital terminals, power grids, or complex automation setups, just clean containers and easy-to-use item pipes.
-- **Built for Mid-to-Late Game** - Gives you clean, practical storage and item transport once your bases, mines, and farms outgrow walls of regular chests and hopper chains.
+- **Simple Storage & Transport, Nothing More** - No digital terminals, power grids, or complex automation setups, just clean containers and easy-to-use item and fluid pipes.
+- **Built for Mid-to-Late Game** - Gives you clean, practical item and fluid logistics once your bases, mines, and farms outgrow walls of regular chests, hopper chains, and endless buckets.
 
 ---
 
@@ -31,9 +35,6 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard 
 
 **X Storage & Transporters** is currently in active development, with new content and improvements being added regularly. Planned additions for upcoming updates include:
 
-- **Fluid Storage & Transport**
-  - **Fluid Container** for storing liquids cleanly and compactly.
-  - **Fluid Transporter** for moving fluids between tanks and machines.
 - **Energy Storage & Transport**
   - **Energy Container** to store NeoForge Energy (FE).
   - **Energy Transporter** for simple, straightforward power transfer.

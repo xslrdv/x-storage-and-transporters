@@ -2,6 +2,7 @@ package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
 import com.xslrdv.xstoragetransporters.block.entity.FluidContainerBlockEntity;
+import com.xslrdv.xstoragetransporters.block.entity.FluidTransporterBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemClusterBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemContainerBlockEntity;
 import com.xslrdv.xstoragetransporters.block.entity.ItemTransporterBlockEntity;
@@ -32,6 +33,10 @@ public class ModBlockEntities {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidContainerBlockEntity>> FLUID_CONTAINER =
         BLOCK_ENTITIES.register("fluid_container",
             () -> new BlockEntityType<>(FluidContainerBlockEntity::new, ModBlocks.FLUID_CONTAINER.get()));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidTransporterBlockEntity>> FLUID_TRANSPORTER =
+        BLOCK_ENTITIES.register("fluid_transporter",
+            () -> new BlockEntityType<>(FluidTransporterBlockEntity::new, ModBlocks.FLUID_TRANSPORTER.get()));
 
     public static void register(IEventBus bus) {
         BLOCK_ENTITIES.register(bus);

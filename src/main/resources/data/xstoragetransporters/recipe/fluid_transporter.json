@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "OGO",
+    "I I",
+    "OGO"
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "G": "minecraft:glass",
+    "O": "minecraft:deepslate"
+  },
+  "result": {
+    "id": "xstoragetransporters:fluid_transporter",
+    "count": 4
+  }
+}

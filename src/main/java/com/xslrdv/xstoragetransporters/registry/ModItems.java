@@ -39,6 +39,11 @@ public class ModItems {
             ModBlocks.FLUID_CONTAINER
         );
 
+    public static final DeferredItem<BlockItem> FLUID_TRANSPORTER = ITEMS.registerSimpleBlockItem(
+        "fluid_transporter",
+        ModBlocks.FLUID_TRANSPORTER
+    );
+
     public static void register(IEventBus bus) {
         ITEMS.register(bus);
         XStorageTransporters.registerAliases(BuiltInRegistries.ITEM, ITEMS);
