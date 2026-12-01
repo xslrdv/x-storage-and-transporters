@@ -12,11 +12,27 @@
   "tooltip.xstoragetransporters.item_container": "Storage: %s slots, 1 stack each",
 
   "block.xstoragetransporters.item_transporter": "Item Transporter",
+  "tooltip.xstoragetransporters.item_transporter": "Transfer: %s items/s",
+  
   "item.xstoragetransporters.wrench": "Wrench",
 
   "block.xstoragetransporters.fluid_container": "Fluid Container",
   "container.xstoragetransporters.fluid_container": "Fluid Container",
   "gui.xstoragetransporters.fluid_container.empty": "Empty",
-  "tooltip.xstoragetransporters.fluid_container": "Capacity: %s mb",
-  "tooltip.xstoragetransporters.fluid_container.stored": "Stored: %s (%s / %s mB)"
+  "tooltip.xstoragetransporters.fluid_container": "Capacity: %s mB",
+  "tooltip.xstoragetransporters.fluid_container.stored": "Stored: %s (%s / %s mB)",
+
+  "block.xstoragetransporters.fluid_transporter": "Fluid Transporter",
+  "tooltip.xstoragetransporters.fluid_transporter": "Transfer: %s mB/s",
+
+  "item.xstoragetransporters.energy_container": "Energy Container",
+  "block.xstoragetransporters.energy_container": "Energy Container",
+  "container.xstoragetransporters.energy_container": "Energy Container",
+  "gui.xstoragetransporters.energy_container.energy": "Energy",
+  "tooltip.xstoragetransporters.energy_container": "Capacity: %s FE",
+  "tooltip.xstoragetransporters.energy_container.stored": "Energy: %s / %s FE",
+
+  "block.xstoragetransporters.energy_transporter": "Energy Transporter",
+  "tooltip.xstoragetransporters.energy_transporter": "Transfer: %s FE/s"
+
 }

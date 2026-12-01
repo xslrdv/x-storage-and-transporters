@@ -17,8 +17,8 @@ import com.xslrdv.xstoragetransporters.registry.ModBlockEntities;
 
 public class ItemTransporterBlockEntity extends BlockEntity {
     private int tickCounter = 0;
-    private static final int TRANSFER_RATE_TICKS = 20; // 1 transfer tick in second
-    private static final int MAX_EXTRACT_AMOUNT = 2;   // item amount for one transfer tick
+    public static final int TRANSFER_RATE_TICKS = 20; // 1 transfer tick in second
+    public static final int MAX_EXTRACT_AMOUNT = 2;   // item amount for one transfer tick
 
     public ItemTransporterBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.ITEM_TRANSPORTER.get(), pos, state);

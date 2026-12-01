@@ -5,7 +5,8 @@
     "xstoragetransporters:item_cluster",
     "xstoragetransporters:item_transporter",
     "xstoragetransporters:fluid_container",
-    "xstoragetransporters:fluid_transporter"
-
+    "xstoragetransporters:fluid_transporter",
+    "xstoragetransporters:energy_container",
+    "xstoragetransporters:energy_transporter"
   ]
 }

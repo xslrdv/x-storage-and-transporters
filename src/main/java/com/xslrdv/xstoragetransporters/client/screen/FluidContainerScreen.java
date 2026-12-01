@@ -2,6 +2,8 @@ package com.xslrdv.xstoragetransporters.client.screen;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
 import com.xslrdv.xstoragetransporters.menu.FluidContainerMenu;
+import com.xslrdv.xstoragetransporters.util.AmountFormatter;
+
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.renderer.RenderPipelines;
@@ -98,7 +100,7 @@ public class FluidContainerScreen extends AbstractContainerScreen<FluidContainer
 
             List<Component> tooltip = List.of(
                     name,
-                    Component.literal(amount + " / " + capacity + " mB")
+                    Component.literal(AmountFormatter.formatFluid(amount, capacity))
             );
             guiGraphics.setTooltipForNextFrame(this.font, tooltip, Optional.empty(), mouseX, mouseY);
         }

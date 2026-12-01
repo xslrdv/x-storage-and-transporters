@@ -29,6 +29,9 @@ public class ModCreativeTabs {
 
                     output.accept(ModItems.FLUID_CONTAINER.get());
                     output.accept(ModItems.FLUID_TRANSPORTER.get());
+
+                    output.accept(ModItems.ENERGY_CONTAINER.get());
+                    output.accept(ModItems.ENERGY_TRANSPORTER.get());
                 })
                 .build();
     }

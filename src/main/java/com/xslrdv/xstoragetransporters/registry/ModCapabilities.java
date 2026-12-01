@@ -1,9 +1,11 @@
 package com.xslrdv.xstoragetransporters.registry;
 
+import com.xslrdv.xstoragetransporters.block.entity.EnergyContainerBlockEntity;
 import net.minecraft.core.Direction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.neoforged.neoforge.transfer.energy.ItemAccessEnergyHandler;
 import net.neoforged.neoforge.transfer.item.VanillaContainerWrapper;
 
 public class ModCapabilities {
@@ -37,6 +39,24 @@ public class ModCapabilities {
             Capabilities.Item.BLOCK,
             ModBlockEntities.FLUID_CONTAINER.get(),
             (be, side) -> be.getItemCapHandler(side)
+        );
+
+        event.registerBlockEntity(
+            Capabilities.Energy.BLOCK,
+            ModBlockEntities.ENERGY_CONTAINER.get(),
+            (blockEntity, side) -> blockEntity.getEnergyStorage()
+        );
+
+        event.registerItem(
+            Capabilities.Energy.ITEM,
+            (stack, access) -> new ItemAccessEnergyHandler(
+                access,
+                ModDataComponents.STORED_ENERGY.get(),
+                EnergyContainerBlockEntity.CAPACITY,
+                EnergyContainerBlockEntity.MAX_TRANSFER,
+                EnergyContainerBlockEntity.MAX_TRANSFER
+            ),
+            ModItems.ENERGY_CONTAINER.get()
         );
     }
 }

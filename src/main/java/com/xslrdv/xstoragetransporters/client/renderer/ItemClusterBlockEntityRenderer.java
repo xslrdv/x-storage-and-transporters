@@ -4,6 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import com.xslrdv.xstoragetransporters.block.ItemClusterBlock;
 import com.xslrdv.xstoragetransporters.block.entity.ItemClusterBlockEntity;
+import com.xslrdv.xstoragetransporters.util.AmountFormatter;
 
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.renderer.SubmitNodeCollector;
@@ -92,7 +93,7 @@ public class ItemClusterBlockEntityRenderer implements BlockEntityRenderer<ItemC
         poseStack.rotateAround(Axis.YP.rotationDegrees(-state.facing.toYRot()), 0.0f, 0.0f, 0.0f);
         poseStack.translate(0.0f, 0.0f, 0.502f);
 
-        // Itemo icon
+        // Item icon
         poseStack.pushPose();
         poseStack.translate(0.0f, 0.145f, 0.0f);
         poseStack.rotateAround(Axis.YP.rotationDegrees(180.0f), 0.0f, 0.0f, 0.0f);
@@ -110,7 +111,7 @@ public class ItemClusterBlockEntityRenderer implements BlockEntityRenderer<ItemC
         float textScale = 0.02f;
         poseStack.scale(textScale, -textScale, textScale);
 
-        String countText = formatCount(state.count);
+        String countText = AmountFormatter.formatItems(state.count);
         Component textComponent = Component.literal(countText);
         float textX = -this.font.width(textComponent) / 2.0f;
 
@@ -128,12 +129,5 @@ public class ItemClusterBlockEntityRenderer implements BlockEntityRenderer<ItemC
         );
         poseStack.popPose();
         poseStack.popPose();
-    }
-
-    private static String formatCount(int count) {
-        if (count >= 1000) {
-            return String.format("%.1fK", count / 1000.0);
-        }
-        return String.valueOf(count);
     }
 }

@@ -3,20 +3,35 @@
 
   "block.xstoragetransporters.item_cluster": "Klaster przedmiotów",
   "container.xstoragetransporters.item_cluster": "Klaster przedmiotów",
-  "gui.xstoragetransporters.item_cluster.take_stack": "Weź stak",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Weź stos",
   "gui.xstoragetransporters.item_cluster.take_one": "Weź przedmiot",
-  "tooltip.xstoragetransporters.item_cluster": "Pojemność: 1 slot, do %s przedmiotów",
+  "tooltip.xstoragetransporters.item_cluster": "Magazyn: 1 slot, do %s przedm.",
 
-  "block.xstoragetransporters.item_container": "Kontener na przedmioty",
-  "container.xstoragetransporters.item_container": "Kontener na przedmioty",
-  "tooltip.xstoragetransporters.item_container": "Pojemność: %s slotów, po 1 staku",
+  "block.xstoragetransporters.item_container": "Pojemnik na przedmioty",
+  "container.xstoragetransporters.item_container": "Pojemnik na przedmioty",
+  "tooltip.xstoragetransporters.item_container": "Magazyn: %s slotów, po 1 stosie",
 
   "block.xstoragetransporters.item_transporter": "Transporter przedmiotów",
+  "tooltip.xstoragetransporters.item_transporter": "Transfer: %s przedm./s",
+
   "item.xstoragetransporters.wrench": "Klucz francuski",
 
-  "block.xstoragetransporters.fluid_container": "Zbiornik na płyny",
-  "container.xstoragetransporters.fluid_container": "Zbiornik na płyny",
+  "block.xstoragetransporters.fluid_container": "Pojemnik na płyny",
+  "container.xstoragetransporters.fluid_container": "Pojemnik na płyny",
   "gui.xstoragetransporters.fluid_container.empty": "Pusty",
   "tooltip.xstoragetransporters.fluid_container": "Pojemność: %s mB",
-  "tooltip.xstoragetransporters.fluid_container.stored": "Przechowywane: %s (%s / %s mB)"
+  "tooltip.xstoragetransporters.fluid_container.stored": "Przechowywane: %s (%s / %s mB)",
+
+  "block.xstoragetransporters.fluid_transporter": "Transporter płynów",
+  "tooltip.xstoragetransporters.fluid_transporter": "Transfer: %s mB/s",
+
+  "item.xstoragetransporters.energy_container": "Pojemnik na energię",
+  "block.xstoragetransporters.energy_container": "Pojemnik na energię",
+  "container.xstoragetransporters.energy_container": "Pojemnik na energię",
+  "gui.xstoragetransporters.energy_container.energy": "Energia",
+  "tooltip.xstoragetransporters.energy_container": "Pojemność: %s FE",
+  "tooltip.xstoragetransporters.energy_container.stored": "Energia: %s / %s FE",
+
+  "block.xstoragetransporters.energy_transporter": "Transporter energii",
+  "tooltip.xstoragetransporters.energy_transporter": "Transfer: %s FE/s"
 }

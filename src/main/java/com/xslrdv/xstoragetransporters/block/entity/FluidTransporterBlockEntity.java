@@ -17,8 +17,8 @@ import com.xslrdv.xstoragetransporters.registry.ModBlockEntities;
 
 public class FluidTransporterBlockEntity extends BlockEntity {
     private int tickCounter = 0;
-    private static final int TRANSFER_RATE_TICKS = 20;
-    private static final int MAX_EXTRACT_AMOUNT = 1000; // 1000 mB in sec (20 ticks)
+    public static final int TRANSFER_RATE_TICKS = 20;
+    public static final int MAX_EXTRACT_AMOUNT = 1000; // 1000 mB in sec (20 ticks)
 
     public FluidTransporterBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.FLUID_TRANSPORTER.get(), pos, state);

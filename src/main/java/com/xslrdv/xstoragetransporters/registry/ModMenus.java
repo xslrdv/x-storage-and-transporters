@@ -1,6 +1,7 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.menu.EnergyContainerMenu;
 import com.xslrdv.xstoragetransporters.menu.FluidContainerMenu;
 import com.xslrdv.xstoragetransporters.menu.ItemClusterMenu;
 import com.xslrdv.xstoragetransporters.menu.ItemContainerMenu;
@@ -25,6 +26,9 @@ public class ModMenus {
 
     public static final DeferredHolder<MenuType<?>, MenuType<FluidContainerMenu>> FLUID_CONTAINER =
         MENUS.register("fluid_container", () -> IMenuTypeExtension.create(FluidContainerMenu::new));
+
+    public static final DeferredHolder<MenuType<?>, MenuType<EnergyContainerMenu>> ENERGY_CONTAINER =
+        MENUS.register("energy_container", () -> IMenuTypeExtension.create(EnergyContainerMenu::new));
 
     public static void register(IEventBus bus) {
         MENUS.register(bus);

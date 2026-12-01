@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "xstoragetransporters:block/energy_container"
+    }
+  }
+}

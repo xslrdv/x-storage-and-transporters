@@ -7,16 +7,31 @@
   "gui.xstoragetransporters.item_cluster.take_one": "Item nehmen",
   "tooltip.xstoragetransporters.item_cluster": "Speicher: 1 Slot, bis zu %s Items",
 
-  "block.xstoragetransporters.item_container": "Item-Container",
-  "container.xstoragetransporters.item_container": "Item-Container",
+  "block.xstoragetransporters.item_container": "Item-Behälter",
+  "container.xstoragetransporters.item_container": "Item-Behälter",
   "tooltip.xstoragetransporters.item_container": "Speicher: %s Slots, je 1 Stapel",
 
   "block.xstoragetransporters.item_transporter": "Item-Transporter",
+  "tooltip.xstoragetransporters.item_transporter": "Transfer: %s Items/s",
+
   "item.xstoragetransporters.wrench": "Schraubenschlüssel",
 
   "block.xstoragetransporters.fluid_container": "Flüssigkeitsbehälter",
   "container.xstoragetransporters.fluid_container": "Flüssigkeitsbehälter",
   "gui.xstoragetransporters.fluid_container.empty": "Leer",
   "tooltip.xstoragetransporters.fluid_container": "Kapazität: %s mB",
-  "tooltip.xstoragetransporters.fluid_container.stored": "Gespeichert: %s (%s / %s mB)"
+  "tooltip.xstoragetransporters.fluid_container.stored": "Gespeichert: %s (%s / %s mB)",
+
+  "block.xstoragetransporters.fluid_transporter": "Flüssigkeitstransporter",
+  "tooltip.xstoragetransporters.fluid_transporter": "Transfer: %s mB/s",
+
+  "item.xstoragetransporters.energy_container": "Energiebehälter",
+  "block.xstoragetransporters.energy_container": "Energiebehälter",
+  "container.xstoragetransporters.energy_container": "Energiebehälter",
+  "gui.xstoragetransporters.energy_container.energy": "Energie",
+  "tooltip.xstoragetransporters.energy_container": "Kapazität: %s FE",
+  "tooltip.xstoragetransporters.energy_container.stored": "Energie: %s / %s FE",
+
+  "block.xstoragetransporters.energy_transporter": "Energietransporter",
+  "tooltip.xstoragetransporters.energy_transporter": "Transfer: %s FE/s"
 }

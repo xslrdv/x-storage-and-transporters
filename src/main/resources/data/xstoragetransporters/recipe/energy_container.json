@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DRD",
+    "ICI",
+    "DRD"
+  ],
+  "key": {
+    "D": "minecraft:deepslate",
+    "R": "minecraft:redstone_block",
+    "C": "minecraft:copper_block",
+    "I": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "xstoragetransporters:energy_container",
+    "count": 1
+  }
+}

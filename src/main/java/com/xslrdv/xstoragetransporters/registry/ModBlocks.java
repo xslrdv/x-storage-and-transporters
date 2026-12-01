@@ -1,6 +1,8 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.block.EnergyContainerBlock;
+import com.xslrdv.xstoragetransporters.block.EnergyTransporterBlock;
 import com.xslrdv.xstoragetransporters.block.FluidContainerBlock;
 import com.xslrdv.xstoragetransporters.block.FluidTransporterBlock;
 import com.xslrdv.xstoragetransporters.block.ItemClusterBlock;
@@ -48,12 +50,28 @@ public class ModBlocks {
         );
 
     public static final DeferredBlock<FluidTransporterBlock> FLUID_TRANSPORTER = BLOCKS.registerBlock(
-        "fluid_transporter",
-        props -> new FluidTransporterBlock(props
-            .strength(3.5f, 6f)
-            .sound(SoundType.IRON)
-            .noOcclusion())
-    );
+            "fluid_transporter",
+            props -> new FluidTransporterBlock(props
+                .strength(3.5f, 6f)
+                .sound(SoundType.IRON)
+                .noOcclusion())
+        );
+
+    public static final DeferredBlock<EnergyContainerBlock> ENERGY_CONTAINER = BLOCKS.registerBlock(
+            "energy_container",
+            props -> new EnergyContainerBlock(props
+                .strength(3.5f, 6f)
+                .sound(SoundType.IRON)
+                .noOcclusion())
+        );
+
+    public static final DeferredBlock<EnergyTransporterBlock> ENERGY_TRANSPORTER = BLOCKS.registerBlock(
+            "energy_transporter",
+            props -> new EnergyTransporterBlock(props
+                .strength(3.5f, 6f)
+                .sound(SoundType.IRON)
+                .noOcclusion())
+        );
 
     public static void register(IEventBus bus) {
         BLOCKS.register(bus);

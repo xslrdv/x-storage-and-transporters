@@ -1,0 +1,7 @@
+{
+  "parent": "xstoragetransporters:block/item_transporter_arm",
+  "textures": {
+    "0": "xstoragetransporters:block/energy_transporter",
+    "particle": "xstoragetransporters:block/energy_transporter"
+  }
+}

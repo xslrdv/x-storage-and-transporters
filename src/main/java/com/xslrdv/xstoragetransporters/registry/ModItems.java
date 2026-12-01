@@ -1,6 +1,7 @@
 package com.xslrdv.xstoragetransporters.registry;
 
 import com.xslrdv.xstoragetransporters.XStorageTransporters;
+import com.xslrdv.xstoragetransporters.item.EnergyContainerBlockItem;
 import com.xslrdv.xstoragetransporters.item.WrenchItem;
 
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -40,9 +41,20 @@ public class ModItems {
         );
 
     public static final DeferredItem<BlockItem> FLUID_TRANSPORTER = ITEMS.registerSimpleBlockItem(
-        "fluid_transporter",
-        ModBlocks.FLUID_TRANSPORTER
-    );
+            "fluid_transporter",
+            ModBlocks.FLUID_TRANSPORTER
+        );
+
+    public static final DeferredItem<EnergyContainerBlockItem> ENERGY_CONTAINER = ITEMS.registerItem(
+            "energy_container",
+            props -> new EnergyContainerBlockItem(ModBlocks.ENERGY_CONTAINER.get(), props),
+            () -> new Item.Properties().stacksTo(1)
+        );
+
+    public static final DeferredItem<BlockItem> ENERGY_TRANSPORTER = ITEMS.registerSimpleBlockItem(
+            "energy_transporter",
+            ModBlocks.ENERGY_TRANSPORTER
+        );
 
     public static void register(IEventBus bus) {
         ITEMS.register(bus);

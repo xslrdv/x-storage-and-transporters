@@ -35,14 +35,14 @@ public class FluidContainerMenu extends AbstractContainerMenu {
         this.data = data;
 
         // Left input slot
-        this.addSlot(new Slot(container, 0, 43, 35) {
+        this.addSlot(new Slot(container, 0, 52, 35) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return hasFluidCapability(stack);
             }
         });
         // Right output slot
-        this.addSlot(new Slot(container, 1, 121, 35) {
+        this.addSlot(new Slot(container, 1, 112, 35) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return false;

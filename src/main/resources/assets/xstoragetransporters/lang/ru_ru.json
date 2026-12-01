@@ -3,20 +3,35 @@
 
   "block.xstoragetransporters.item_cluster": "Кластер предметов",
   "container.xstoragetransporters.item_cluster": "Кластер предметов",
-  "gui.xstoragetransporters.item_cluster.take_stack": "Взять стак",
-  "gui.xstoragetransporters.item_cluster.take_one": "Взять предмет",
-  "tooltip.xstoragetransporters.item_cluster": "Хранилище: 1 слот, до %s предметов",
+  "gui.xstoragetransporters.item_cluster.take_stack": "Забрать стак",
+  "gui.xstoragetransporters.item_cluster.take_one": "Забрать предмет",
+  "tooltip.xstoragetransporters.item_cluster": "Хранилище: 1 слот, до %s предм.",
 
   "block.xstoragetransporters.item_container": "Контейнер предметов",
   "container.xstoragetransporters.item_container": "Контейнер предметов",
-  "tooltip.xstoragetransporters.item_container": "Хранилище: %s слота, по 1 стаку",
+  "tooltip.xstoragetransporters.item_container": "Хранилище: %s слотов, по 1 стаку",
 
   "block.xstoragetransporters.item_transporter": "Транспортёр предметов",
+  "tooltip.xstoragetransporters.item_transporter": "Передача: %s предм./с",
+
   "item.xstoragetransporters.wrench": "Гаечный ключ",
 
   "block.xstoragetransporters.fluid_container": "Жидкостный контейнер",
   "container.xstoragetransporters.fluid_container": "Жидкостный контейнер",
   "gui.xstoragetransporters.fluid_container.empty": "Пусто",
-  "tooltip.xstoragetransporters.fluid_container": "Вместимость: %s мБ",
-  "tooltip.xstoragetransporters.fluid_container.stored": "Хранится: %s (%s / %s мБ)"
+  "tooltip.xstoragetransporters.fluid_container": "Ёмкость: %s mB",
+  "tooltip.xstoragetransporters.fluid_container.stored": "Хранится: %s (%s / %s mB)",
+
+  "block.xstoragetransporters.fluid_transporter": "Жидкостный транспортёр",
+  "tooltip.xstoragetransporters.fluid_transporter": "Передача: %s mB/с",
+
+  "item.xstoragetransporters.energy_container": "Энергетический контейнер",
+  "block.xstoragetransporters.energy_container": "Энергетический контейнер",
+  "container.xstoragetransporters.energy_container": "Энергетический контейнер",
+  "gui.xstoragetransporters.energy_container.energy": "Энергия",
+  "tooltip.xstoragetransporters.energy_container": "Ёмкость: %s FE",
+  "tooltip.xstoragetransporters.energy_container.stored": "Энергия: %s / %s FE",
+
+  "block.xstoragetransporters.energy_transporter": "Энергетический транспортёр",
+  "tooltip.xstoragetransporters.energy_transporter": "Передача: %s FE/с"
 }

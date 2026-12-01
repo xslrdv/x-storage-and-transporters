@@ -1,45 +1,45 @@
 # 📦 X Storage & Transporters
-A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard Chests, Hoppers, and Buckets with balanced storage and logistics. Equipped with high-capacity **Item Containers**, bulk **Item Clusters**, **Fluid Containers**, and simple **Transporters** (*Pipes*) for moving items and liquids, it brings clean, intuitive storage management seamlessly into survival gameplay.
-
-> ⚠️ **Early Development:** This mod is in active development - new features, energy storage/transport, and upgrades are planned for upcoming releases.
+A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard Chests, Hoppers, Buckets, and power cables with balanced storage and logistics. Equipped with **Item Containers**, bulk **Item Clusters**, **Fluid Containers**, **Energy Containers**, and simple **Transporters** (*Pipes*) for moving items, liquids, and Forge Energy (FE), it brings clean, intuitive storage management seamlessly into survival gameplay.
 
 ---
 
 ## ✨ Features
 
 - **Item Container**
-  - Spacious multi-slot storage block featuring **54** slots (1 stack per slot) for organizing diverse items in a *single compact block*.
+  - Spacious multi-slot storage block featuring **54 slots** (1 stack per slot) for organizing diverse items in a *single compact block*.
 - **Item Cluster**
-  - High-capacity bulk storage block holding 1 slot with up to **4096** items of a single type.
+  - High-capacity bulk storage block holding **1 slot** with up to **4,096 items** of a single type, displaying the stored item and count directly on its front panel.
 - **Item Transporter (Pipes)**
   - Easy-to-use item pipes for transferring items cleanly between *containers*, *clusters*, and *vanilla blocks* without complex wiring or lag.
-  - Transfers **2 items per second** between connected containers.
+  - Transfers **2 items per second** between connected inventories.
 - **Fluid Container**
-  - Compact liquid storage block for holding and managing fluids cleanly without sprawling tank setups.
+  - Compact liquid storage block holding up to **16,000 mB** (16 buckets) of fluid, preserving stored liquid when broken or wrenched.
 - **Fluid Transporter (Pipes)**
-  - Straightforward fluid pipes for pumping and transferring liquids between *fluid containers* and *fluid-handling blocks*.
+  - Straightforward fluid pipes for pumping and transferring liquids between *fluid containers* and *fluid-handling blocks* at **1,000 mB/s**.
+- **Energy Container**
+  - Compact power storage block holding up to **100,000 FE** (NeoForge Energy), compatible with any FE-powered machines, generators, and items from other mods.
+  - Features built-in **charging (`+`)** and **discharging (`-`)** GUI slots for FE tools, armor, batteries, and portable Energy Containers, while retaining stored charge when picked up.
+- **Energy Transporter (Pipes)**
+  - Simple power cables for transferring Forge Energy (FE) between generators, *energy containers*, and machines at **1,000 FE/s**.
 - **Wrench Configuration**
-  - Craft a *Wrench* using an *Iron Nugget*, a *Stick*, and *Gray Dye* to easily configure transporter connections, extraction modes, or dismantle blocks.
+  - Craft a *Wrench* using an *Iron Nugget*, a *Stick*, and *Gray Dye* to easily toggle transporter connections, switch extraction modes, or safely dismantle blocks while keeping their contents.
 
 ---
 
 ## 💡 Why X Storage & Transporters?
 
 - **Vanilla-Friendly & Balanced, Not Overpowered** - Fair crafting recipes and reasonable capacities keep survival progression meaningful.
-- **Simple Storage & Transport, Nothing More** - No digital terminals, power grids, or complex automation setups, just clean containers and easy-to-use item and fluid pipes.
-- **Built for Mid-to-Late Game** - Gives you clean, practical item and fluid logistics once your bases, mines, and farms outgrow walls of regular chests, hopper chains, and endless buckets.
+- **Simple Storage & Transport, Nothing More** - No digital terminals or overly complex automation networks, just clean containers and easy-to-use item, fluid, and energy pipes.
+- **Built for Mid-to-Late Game** - Gives you clean, practical logistics once your bases, mines, and farms outgrow walls of regular chests, hopper chains, and endless buckets.
 
 ---
 
 ## 🚧 Roadmap & Planned Features
 
-**X Storage & Transporters** is currently in active development, with new content and improvements being added regularly. Planned additions for upcoming updates include:
+Core storage and transport systems for items, fluids, and energy are now implemented. Future updates will focus on:
 
-- **Energy Storage & Transport**
-  - **Energy Container** to store NeoForge Energy (FE).
-  - **Energy Transporter** for simple, straightforward power transfer.
-- **Upgrades**
-  - Modular **Upgrades** for containers and transporters to expand capacity, increase transfer speed, and add extra utility while keeping progression balanced.
+- **Modular Upgrades**
+  - Tiered **Upgrades** for all containers and transporters (*Item*, *Fluid*, and *Energy*) to expand storage capacities, increase transfer speeds, and add extra utility while keeping progression balanced.
 
 ---
 
