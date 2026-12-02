@@ -162,10 +162,7 @@ public class EnergyContainerBlockEntity extends BlockEntity implements MenuProvi
     public void tickServer() {
         if (this.level == null || this.level.isClientSide()) return;
 
-        // 1. Слот 0 (ПЛЮС): заряжаем предмет из энергии контейнера
         processSlot(CHARGE_SLOT, true);
-
-        // 2. Слот 1 (МИНУС): забираем энергию из предмета в контейнер
         processSlot(DISCHARGE_SLOT, false);
     }
 

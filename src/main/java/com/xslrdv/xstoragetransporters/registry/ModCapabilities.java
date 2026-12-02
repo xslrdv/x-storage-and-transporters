@@ -7,6 +7,8 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.transfer.energy.ItemAccessEnergyHandler;
 import net.neoforged.neoforge.transfer.item.VanillaContainerWrapper;
+import com.xslrdv.xstoragetransporters.block.entity.FluidContainerBlockEntity;
+import net.neoforged.neoforge.transfer.fluid.ItemAccessFluidHandler;
 
 public class ModCapabilities {
 
@@ -39,6 +41,16 @@ public class ModCapabilities {
             Capabilities.Item.BLOCK,
             ModBlockEntities.FLUID_CONTAINER.get(),
             (be, side) -> be.getItemCapHandler(side)
+        );
+
+        event.registerItem(
+            Capabilities.Fluid.ITEM,
+            (stack, access) -> new ItemAccessFluidHandler(
+                access,
+                ModDataComponents.STORED_FLUID.get(),
+                FluidContainerBlockEntity.CAPACITY
+            ),
+            ModItems.FLUID_CONTAINER.get()
         );
 
         event.registerBlockEntity(

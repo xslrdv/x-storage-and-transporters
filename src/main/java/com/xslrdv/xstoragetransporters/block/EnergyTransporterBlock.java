@@ -29,6 +29,7 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import org.jetbrains.annotations.Nullable;
+import net.minecraft.world.level.material.Fluid;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -224,5 +225,10 @@ public class EnergyTransporterBlock extends BaseEntityBlock {
         if (y > max + eps && state.getValue(CONNECTIONS.get(Direction.UP)).isConnected())    return Direction.UP;
 
         return hitResult.getDirection();
+    }
+
+    @Override
+    protected boolean canBeReplaced(BlockState state, Fluid fluid) {
+        return false;
     }
 }

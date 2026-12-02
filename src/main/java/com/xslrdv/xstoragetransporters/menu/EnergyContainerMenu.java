@@ -32,7 +32,6 @@ public class EnergyContainerMenu extends AbstractContainerMenu {
         this.container = container;
         this.data = data;
 
-        // Слот 0 (слева, x=43): ПЛЮС — заряжает предмет из контейнера
         this.addSlot(new Slot(container, 0, 43, 35) {
             @Override
             public boolean mayPlace(ItemStack stack) {
@@ -40,7 +39,6 @@ public class EnergyContainerMenu extends AbstractContainerMenu {
             }
         });
 
-        // Слот 1 (справа, x=117): МИНУС — разряжает предмет в контейнер
         this.addSlot(new Slot(container, 1, 117, 35) {
             @Override
             public boolean mayPlace(ItemStack stack) {
@@ -73,7 +71,6 @@ public class EnergyContainerMenu extends AbstractContainerMenu {
             if (!moveItemStackTo(sourceStack, 2, 38, true)) return ItemStack.EMPTY;
         } else {
             if (hasEnergyCapability(sourceStack)) {
-                // Пробуем положить в слот 0, если занят — в слот 1
                 if (!moveItemStackTo(sourceStack, 0, 2, false)) return ItemStack.EMPTY;
             } else {
                 return ItemStack.EMPTY;

@@ -26,7 +26,7 @@ public class EnergyContainerBlockItem extends BlockItem {
 
     @Override
     public int getBarColor(ItemStack stack) {
-        return 0x80ff7f;
+        return 0xff0000;
 
     }
 

@@ -49,25 +49,30 @@ public class FluidContainerBlock extends Block implements EntityBlock {
     protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
                                           Player player, InteractionHand hand, BlockHitResult hitResult) {
         if (level.getBlockEntity(pos) instanceof FluidContainerBlockEntity containerBE) {
-            ItemAccess itemAccess = ItemAccess.forPlayerInteraction(player, hand);
-            ResourceHandler<FluidResource> itemFluidHandler = itemAccess.getCapability(Capabilities.Fluid.ITEM);
-
-            if (itemFluidHandler != null) {
-                ResourceHandler<FluidResource> tankStorage = containerBE.getFluidStorage();
-
+            ItemAccess probeAccess = ItemAccess.forHandlerIndex(
+                    net.neoforged.neoforge.transfer.item.VanillaContainerWrapper.of(new net.minecraft.world.SimpleContainer(stack.copyWithCount(1))), 0
+            );
+            if (probeAccess.getCapability(Capabilities.Fluid.ITEM) != null) {
                 if (!level.isClientSide()) {
-                    if (transferFluid(itemFluidHandler, tankStorage, level, pos, true)) {
-                        return InteractionResult.SUCCESS;
-                    }
-                    if (transferFluid(tankStorage, itemFluidHandler, level, pos, false)) {
-                        return InteractionResult.SUCCESS;
-                    }
-                    return InteractionResult.TRY_WITH_EMPTY_HAND;
-                }
+                    ItemAccess itemAccess = player.hasInfiniteMaterials()
+                            ? ItemAccess.forHandlerIndex(
+                                    net.neoforged.neoforge.transfer.item.VanillaContainerWrapper.of(player.getInventory()),
+                                    hand == InteractionHand.MAIN_HAND
+                                            ? player.getInventory().getSelectedSlot()
+                                            : net.minecraft.world.entity.player.Inventory.SLOT_OFFHAND
+                            )
+                            : ItemAccess.forPlayerInteraction(player, hand);
 
-                boolean canTransfer = canTransferFluid(itemFluidHandler, tankStorage)
-                        || canTransferFluid(tankStorage, itemFluidHandler);
-                return canTransfer ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
+                    ResourceHandler<FluidResource> itemFluidHandler = itemAccess.getCapability(Capabilities.Fluid.ITEM);
+                    if (itemFluidHandler != null) {
+                        ResourceHandler<FluidResource> tankStorage = containerBE.getFluidStorage();
+                        if (!transferFluid(itemFluidHandler, tankStorage, level, pos, true)) {
+                            transferFluid(tankStorage, itemFluidHandler, level, pos, false);
+                        }
+                        player.containerMenu.broadcastChanges();
+                    }
+                }
+                return InteractionResult.SUCCESS;
             }
         }
 
@@ -112,21 +117,6 @@ public class FluidContainerBlock extends Block implements EntityBlock {
                         level.playSound(null, pos, sound, SoundSource.BLOCKS, 1.0F, 1.0F);
                         return true;
                     }
-                }
-            }
-        }
-        return false;
-    }
-
-    private static boolean canTransferFluid(ResourceHandler<FluidResource> source,
-                                            ResourceHandler<FluidResource> target) {
-        for (int i = 0; i < source.size(); i++) {
-            FluidResource resource = source.getResource(i);
-            if (resource.isEmpty()) continue;
-            try (Transaction sim = Transaction.openRoot()) {
-                int extracted = source.extract(i, resource, FluidContainerBlockEntity.CAPACITY, sim);
-                if (extracted > 0 && target.insert(resource, extracted, sim) > 0) {
-                    return true;
                 }
             }
         }

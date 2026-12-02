@@ -142,7 +142,7 @@ public class ModClientEvents {
                         "tooltip.xstoragetransporters.energy_container.stored",
                         AmountFormatter.format(stored),
                         AmountFormatter.format(EnergyContainerBlockEntity.CAPACITY)
-                    ).withStyle(ChatFormatting.GREEN)
+                    ).withStyle(ChatFormatting.RED)
                 );
             }
         }

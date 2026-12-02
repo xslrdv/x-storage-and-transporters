@@ -20,7 +20,7 @@
   "container.xstoragetransporters.fluid_container": "Fluid Container",
   "gui.xstoragetransporters.fluid_container.empty": "Empty",
   "tooltip.xstoragetransporters.fluid_container": "Capacity: %s mB",
-  "tooltip.xstoragetransporters.fluid_container.stored": "Stored: %s (%s / %s mB)",
+  "tooltip.xstoragetransporters.fluid_container.stored": "%s: %s / %s mB",
 
   "block.xstoragetransporters.fluid_transporter": "Fluid Transporter",
   "tooltip.xstoragetransporters.fluid_transporter": "Transfer: %s mB/s",
