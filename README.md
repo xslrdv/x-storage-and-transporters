@@ -1,5 +1,5 @@
 # 📦 X Storage & Transporters
-A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard Chests, Hoppers, Buckets, and power cables with balanced storage and logistics. Equipped with **Item Containers**, bulk **Item Clusters**, **Fluid Containers**, **Energy Containers**, and simple **Transporters** (*Pipes*) for moving items, liquids, and Forge Energy (FE), it brings clean, intuitive storage management seamlessly into survival gameplay.
+A vanilla-friendly **Minecraft** mod for **NeoForge** that adds industrial-style storage and logistics transportesrt (pipes) to connect your containers,  machines and factories. Designed with clean, straightforward mechanics and a cohesive industrial look, it expands on standard Chests, Hoppers, Buckets, and power cables with **Item Containers**, bulk **Item Clusters**, **Fluid Containers**, **Energy Containers**, and simple **Transporters** (*Pipes*) - integrating smoothly into survival gameplay without unnecessary complexity.
 
 ---
 
@@ -29,8 +29,8 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that complements standard 
 ## 💡 Why X Storage & Transporters?
 
 - **Vanilla-Friendly & Balanced, Not Overpowered** - Fair crafting recipes and reasonable capacities keep survival progression meaningful.
-- **Simple Storage & Transport, Nothing More** - No digital terminals or overly complex automation networks, just clean containers and easy-to-use item, fluid, and energy pipes.
-- **Built for Mid-to-Late Game** - Gives you clean, practical logistics once your bases, mines, and farms outgrow walls of regular chests, hopper chains, and endless buckets.
+- **Simple Storage & Transport, Nothing More** - No digital terminals or overly complex automation networks - just straightforward mechanics, clean containers, and easy-to-use item, fluid, and energy transporters (pipes).
+- **Built for Machines & Factories** - Gives your bases, mines, and industrial setups a cohesive look and practical logistics once you outgrow walls of regular chests, hopper chains, and endless buckets.
 
 ---
 
